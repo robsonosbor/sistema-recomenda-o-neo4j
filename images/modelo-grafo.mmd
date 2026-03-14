@@ -1,0 +1,13 @@
+graph TD
+    subgraph "Sistema de Recomendação de Músicas"
+        U[User<br/>name, id] -->|LISTENED_TO<br/>times, date| S[Song<br/>track_name, streams,<br/>released_year, bpm, key]
+        U -->|LIKES<br/>rating| S
+        U -->|FOLLOWS<br/>since| A[Artist<br/>name]
+        S -->|PERFORMED_BY| A
+        S -->|IN_GENRE| G[Genre<br/>name]
+    end
+
+    style U fill:#e1f5fe
+    style S fill:#f3e5f5
+    style A fill:#e8f5e8
+    style G fill:#fff3e0

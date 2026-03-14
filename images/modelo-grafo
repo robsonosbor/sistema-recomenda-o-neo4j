@@ -1,0 +1,21 @@
+// Modelo do Grafo - Sistema de Recomendação de Músicas
+digraph {
+	rankdir=TB size="8,6"
+	U [label="User
+(name, id)" fillcolor=lightblue shape=box style=filled]
+	S [label="Song
+(track_name, streams,
+released_year, bpm, key)" fillcolor=lightpink shape=box style=filled]
+	A [label="Artist
+(name)" fillcolor=lightgreen shape=box style=filled]
+	G [label="Genre
+(name)" fillcolor=lightyellow shape=box style=filled]
+	U -> S [label="LISTENED_TO
+(times, date)"]
+	U -> S [label="LIKES
+(rating)"]
+	U -> A [label="FOLLOWS
+(since)"]
+	S -> A [label=PERFORMED_BY]
+	S -> G [label=IN_GENRE]
+}
